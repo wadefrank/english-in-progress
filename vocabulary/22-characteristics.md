@@ -1,0 +1,8 @@
+# Characteristics
+
+
+thorny
+
+## Sound
+
+deafening
