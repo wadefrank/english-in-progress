@@ -1,0 +1,8 @@
+# Obsidian 配置、插件和主题
+/.obsidian/
+
+# Obsidian 回收站
+/.trash/
+
+# macOS 目录元数据
+.DS_Store
